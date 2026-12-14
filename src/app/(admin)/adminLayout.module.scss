@@ -1,0 +1,220 @@
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-primary, #090d0c);
+  color: var(--text-main, #f8fafc);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.sidebar {
+  width: 268px;
+  background: var(--bg-sidebar, rgba(11, 17, 15, 0.97));
+  border-right: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.14));
+  padding: 22px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 18px;
+  border-bottom: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.12));
+  margin-bottom: 16px;
+
+  strong {
+    display: block;
+    font-size: 1.05rem;
+    color: var(--text-main, #f8fafc);
+  }
+
+  small {
+    color: var(--accent-bright, #34d399);
+    font-size: 0.78rem;
+  }
+}
+
+.brandIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, var(--accent-primary, #059669), var(--accent-bright, #34d399));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.sectionLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--text-muted, #94a3b8);
+  padding: 0 10px;
+  margin-bottom: 10px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 13px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--text-muted, #94a3b8);
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: all 0.18s ease;
+
+  &:hover {
+    background: var(--accent-soft, rgba(16, 185, 129, 0.12));
+    color: var(--text-main, #f8fafc);
+  }
+
+  &.active {
+    background: var(--accent-soft, rgba(16, 185, 129, 0.16));
+    border: 1px solid var(--border-accent, rgba(52, 211, 153, 0.35));
+    color: var(--accent-bright, #34d399);
+    font-weight: 600;
+  }
+}
+
+.switchBtn {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 13px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent-bright, #34d399);
+  background: var(--accent-soft, rgba(16, 185, 129, 0.12));
+  border: 1px solid var(--border-accent, rgba(52, 211, 153, 0.3));
+  transition: all 0.18s ease;
+
+  &:hover {
+    filter: brightness(1.12);
+  }
+}
+
+.profileBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--bg-elevated, rgba(20, 32, 29, 0.9));
+  border: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.14));
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-primary, #059669), var(--accent-bright, #34d399));
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profileInfo {
+  flex: 1;
+  min-width: 0;
+
+  strong {
+    display: block;
+    font-size: 0.86rem;
+    color: var(--text-main, #f8fafc);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  small {
+    color: var(--accent-bright, #34d399);
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+}
+
+.mainArea {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: 64px;
+  padding: 0 28px;
+  background: var(--bg-topbar, rgba(9, 13, 12, 0.88));
+  border-bottom: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.12));
+  backdrop-filter: blur(14px);
+  position: sticky;
+  top: 0;
+  z-index: 35;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.topbarTitle {
+  display: flex;
+  flex-direction: column;
+
+  strong {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-main, #f8fafc);
+  }
+
+  small {
+    font-size: 0.76rem;
+    color: var(--text-muted, #94a3b8);
+  }
+}
+
+.topbarActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.roleBadge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft, rgba(16, 185, 129, 0.14));
+  border: 1px solid var(--border-accent, rgba(52, 211, 153, 0.35));
+  color: var(--accent-bright, #34d399);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: 24px 28px;
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+}
