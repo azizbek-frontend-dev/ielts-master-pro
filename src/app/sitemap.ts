@@ -1,16 +1,16 @@
 import type { MetadataRoute } from "next";
 
+const BASE_URL = "https://www.ielts-pro-ai.uz";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://ielts-master-ai.vercel.app",
-      lastModified: new Date(),
+      url: `${BASE_URL}/`,
       changeFrequency: "daily",
       priority: 1,
     },
     {
-      url: "https://ielts-master-ai.vercel.app/login",
-      lastModified: new Date(),
+      url: `${BASE_URL}/login`,
       changeFrequency: "monthly",
       priority: 0.8,
     },
